@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nom Nom House - Fresh Sushi & Sweet Shakes</title>
+   
+    <link rel="stylesheet" href="style.css">
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+
+    <header>
+        <div class="header-container">
+       
+            <div class="logo-box">
+                <img src="images/logo.png" alt="Nom Nom House Logo" class="restaurant-logo">
+                <div class="brand-text">
+                    <h1>Nom Nom House</h1>
+                    <p class="tagline">Fresh Sushi • Sweet Shakes • Great Times</p>
+                </div>
+            </div>
+
+           
+            <nav>
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#reservation" class="nav-link">Reservation</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h2>Welcome to Nom Nom House</h2>
+            <p>Experience the perfect hand crafted sushi rolls and 
+                milkshakes in a welcoming atmosphere.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">View Our Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div class="container flex-container">
+
+        
+            <section id="menu" class="menu-section">
+                <h2>Our Delicious Menu</h2>
+                <p class="section-desc">Hand rolled sushi using fresh daily catches and custom sweet shakes made with
+                    organic ingredients.</p>
+
+        
+                <div class="menu-category-card">
+                    <div class="category-header">
+                        <img src="images/sushi_rolls.png" alt="Fresh Sushi Rolls" class="category-image">
+                        <div class="category-overlay">
+                            <h3>Our Sushi Rolls</h3>
+                        </div>
+                    </div>
+
+                 
+                    <table class="menu-table">
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Description</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="item-name">California Roll</td>
+                                <td>Crab, avocado, and cucumber.</td>
+                                <td class="item-price">$8.99</td>
+                            </tr>
+                            <tr>
+                                <td class="item-name">Spicy Tuna Roll</td>
+                                <td>Fresh tuna with spicy sauce and green onions.</td>
+                                <td class="item-price">$9.99</td>
+                            </tr>
+                            <tr>
+                                <td class="item-name">Dragon Roll</td>
+                                <td>Eel and avocado with a sweet glaze.</td>
+                                <td class="item-price">$13.99</td>
+                            </tr>
+                            <tr>
+                                <td class="item-name">Crunchy Shrimp Roll</td>
+                                <td>Tempura shrimp with crunchy toppings and spicy mayo.</td>
+                                <td class="item-price">$11.49</td>
+                            </tr>
+                            <tr>
+                                <td class="item-name">Rainbow Roll</td>
+                                <td>California roll topped with assorted fresh fish and avocado.</td>
+                                <td class="item-price">$14.99</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+              
+                <div class="menu-category-card">
+                    <div class="category-header">
+                        <img src="images/sweet_shakes.png" alt="Creamy Milkshakes" class="category-image">
+                        <div class="category-overlay">
+                            <h3>Sweet Shakes</h3>
+                        </div>
+                    </div>
+
+                 
+                    <table class="menu-table">
+                        <thead>
+                            <tr>
+                                <th>Item</th>
+                                <th>Description</th>
+                                <th>Price</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="item-name">Matcha Shake</td>
+                                <td>Premium Uji matcha blended with creamy vanilla ice cream.</td>
+                                <td class="item-price">$6.49</td>
+                            </tr>
+                            <tr>
+                                <td class="item-name">Mango Smoothie</td>
+                                <td>Sweet alphonso mango purée blended with yogurt and fresh honey.</td>
+                                <td class="item-price">$5.99</td>
+                            </tr>
+                            <tr>
+                                <td class="item-name">Strawberry Shake</td>
+                                <td>Fresh, local strawberries blended with sweet cream.</td>
+                                <td class="item-price">$5.49</td>
+                            </tr>
+                            <tr>
+                                <td class="item-name">Chocolate Shake</td>
+                                <td>Rich Belgian cocoa syrup mixed with milk and chocolate fudge.</td>
+                                <td class="item-price">$5.49</td>
+                            </tr>
+                            <tr>
+                                <td class="item-name">Vanilla Shake</td>
+                                <td>Classic Madagascar vanilla bean ice cream shake.</td>
+                                <td class="item-price">$4.99</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+     
+            <aside class="sidebar">
+
+              
+                <section id="reservation" class="sidebar-section reservation-card">
+                    <h2>Book a Table</h2>
+                    <p class="section-desc">Plan your visit with us! Fill out the form below to secure your table.</p>
+
+                    <form action="#" method="POST" class="reservation-form"
+                        onsubmit="event.preventDefault(); alert('Reservation requested successfully! We will contact you soon.');">
+                        <!-- Name Field -->
+                        <div class="form-group">
+                            <label for="res-name">Full Name</label>
+                            <input type="text" id="res-name" name="name" required placeholder="e.g. Mr. Kim">
+                        </div>
+
+                    
+                        <div class="form-group">
+                            <label for="res-email">Email Address</label>
+                            <input type="email" id="res-email" name="email" required placeholder="e.g. kim@email.com">
+                        </div>
+
+                        <div class="form-group row">
+                            <div class="col">
+                                <label for="res-date">Date</label>
+                                <input type="date" id="res-date" name="date" required>
+                            </div>
+                            <div class="col">
+                                <label for="res-time">Time</label>
+                                <input type="time" id="res-time" name="time" required>
+                            </div>
+                        </div>
+
+                       
+                        <div class="form-group">
+                            <label for="res-size">Party Size</label>
+                            <select id="res-size" name="party_size" required>
+                                <option value="" disabled selected>Select number of guests</option>
+                                <option value="1">1 Person</option>
+                                <option value="2">2 People</option>
+                                <option value="3">3 People</option>
+                                <option value="4">4 People</option>
+                                <option value="5">5 People</option>
+                                <option value="6">6 People</option>
+                                <option value="7">7 People</option>
+                                <option value="8+">8+ People (Group Event)</option>
+                            </select>
+                        </div>
+
+                     
+                        <div class="form-group">
+                            <label for="res-requests">Special Requests / Occasion</label>
+                            <textarea id="res-requests" name="requests" rows="3"
+                                placeholder="Birthday, allergies, high chair..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+                    </form>
+                </section>
+
+              
+                <section id="about" class="sidebar-section info-card">
+                    <h2>About the Founder</h2>
+                    <p class="about-text">
+                        Selina Balawi founded <strong>Nom Nom House</strong> to bring fresh sushi and delicious drinks to the
+                        community. With years of culinary experience from OCC culinary program, Miss Balawi believes that dining is more than just
+                        eating it's about creating lasting memories with friends and family over extraordinary flavors.
+                    </p>
+                </section>
+
+             
+                <section id="contact" class="sidebar-section info-card">
+                    <h2>Get In Touch</h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <div>
+                                <span class="label">Phone Number</span>
+                                <span class="val">(555) 123-4567</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">✉️</span>
+                            <div>
+                                <span class="label">Email Address</span>
+                                <span class="val">nomnomhouse@email.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <div>
+                                <span class="label">Location</span>
+                                <span class="val">123 Foodie Blvd, Sushi Town</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </aside>
+
+        </div>
+    </main>
+
+   
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Nom Nom House. All Rights Reserved.</p>
+            <p class="footer-sub">Designed with care for Oakland Community College.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
